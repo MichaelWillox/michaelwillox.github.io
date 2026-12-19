@@ -15,7 +15,7 @@ toc: false
 
 [I measure what drives productivity and environmental performance, and test whether public policy works.]{.positioning}
 
-[Senior Research Economist, Statistics Canada · PhD in Economics and Finance, Brunel University London (2026)]{.roles}
+[Senior Research Economist, Statistics Canada · PhD in Economics and Finance, Brunel University of London, UK (2026)]{.roles}
 
 I have more than twenty years of experience across five federal departments and agencies, including Finance Canada and Statistics Canada. I estimate productivity and efficiency from firm- and industry-level data, evaluate the effects of programs and policies, and build data products that businesses and governments use to make decisions.
 
@@ -29,7 +29,7 @@ I have more than twenty years of experience across five federal departments and 
 
 -   **Productivity measurement.** Industry and business-sector productivity, Canada–U.S. comparisons, and benchmarking tools for firms.
 -   **Environmental economics.** How carbon pricing and emissions affect firm efficiency, and environmentally adjusted productivity.
--   **Impact evaluation.** Causal estimates of program effects for federal departments and Crown corporations, including BDC and Export Development Canada.
+-   **Impact evaluation.** Causal estimates of program effects for federal departments and Crown corporations, including the Business Development Bank of Canada and Export Development Canada.
 
 ## Featured work
 

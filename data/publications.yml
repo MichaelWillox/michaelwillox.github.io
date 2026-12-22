@@ -29,6 +29,38 @@ publications:
 
 # ===== Peer-reviewed journal articles ======================================
 
+  - id: willox-2026-cleantech
+    type: journal
+    authors: ["Willox, Michael"]
+    year: 2026
+    title: "Clean technology investment and firm financial performance: Evidence from Canadian administrative data"
+    venue: "Journal of Cleaner Production"
+    volume: 589
+    pages: 150177  
+    url: "http://doi.org/10.1016/j.jclepro.2026.150177"
+    abstract: >-
+      Clean technology investment is intended to improve environmental 
+      performance, but its financial consequencesfor investing firms remain 
+      uncertain. This study examines those consequences using Canadian 
+      administrative business data from 2009 to 2022. The descriptive panel 
+      contains approximately 9.5 million firm-year observations. A staggered 
+      difference-in-differences design compares firms making their first recorded 
+      acquisition of Class 43.2 clean energy or energy conservation equipment with 
+      firms without recorded acquisitions in either clean technology tax class. 
+      The baseline estimates retain 1317 adopting firms. Outcomes measure annual 
+      revenue and employment growth, the annual change in 
+      inverse-hyperbolic-sine-transformed return on assets, and revenue growth 
+      less employment growth. Averaged over the acquisition year and the 
+      following five years, the estimates are 0.009, 0.001, 0.010, and 0.008, 
+      respectively. Their conventional 95% confidence intervals include zero. The
+      year-five return-on-assets estimate is positive under simultaneous 
+      inference, but loses significance in several specifications and under modest 
+      departures from parallel trends. Pre-treatment diagnostics also differ across 
+      tests. These findings do not establish either the absence of financial 
+      benefits or recovery of investment costs. They concern investment under 
+      the prevailing tax rules and do not separately identify the tax incentive's 
+      effect.
+
   - id: gu-willox-2023
     type: journal
     authors: ["Gu, Wulong", "Willox, Michael"]
@@ -235,7 +267,7 @@ publications:
     type: working
     authors: ["Willox, Michael"]
     year: "in progress"
-    title: "Canada's Long-Term Productivity Growth in Perspective"
+    title: "Canada’s Long-Term Productivity Performance, 1961 to 2023: Where the Slowdown Came From and the Challenges Ahead"
     venue: "Working paper, Statistics Canada"
 
   - id: abbes-etal-scaling-up
@@ -245,7 +277,7 @@ publications:
     title: "Scaling Up Medium-Sized Firms in Canada: The Role of Patents"
     venue: "Working paper, Statistics Canada"
 
-# ===== PhD research (Brunel University London) =============================
+# ===== PhD research (Brunel University of London) =============================
 # Thesis papers. Source: Michael's 2026 BoC resume.
 
   - id: phd-eamfp
@@ -253,18 +285,18 @@ publications:
     authors: ["Willox, Michael"]
     year: "in progress"
     title: "Environmentally Adjusted Manufacturing Factor Productivity in Canadian Industries"
-    venue: "Doctoral thesis paper, Brunel University London"
+    venue: "Doctoral thesis paper, Brunel University of London"
 
   - id: phd-robots
     type: phd
     authors: ["Willox, Michael"]
     year: "in progress"
     title: "Industrial Robot Adoption and Emissions Intensity in Canadian Manufacturing"
-    venue: "Doctoral thesis paper, Brunel University London"
+    venue: "Doctoral thesis paper, Brunel University of London"
 
   - id: phd-cleantech
     type: phd
     authors: ["Willox, Michael"]
     year: "in progress"
     title: "Clean Technology Investment and Firm Financial Performance: Evidence from Canadian Administrative Data"
-    venue: "Doctoral thesis paper, Brunel University London"
+    venue: "Doctoral thesis paper, Brunel University of London"

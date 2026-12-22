@@ -22,7 +22,7 @@ format-links: false
 **Senior Research Economist \| Statistics Canada, Ottawa, Canada**\
 [Michael.Willox@statcan.gc.ca](mailto:Michael.Willox@statcan.gc.ca)
 
-**PhD in Economics and Finance \| Brunel University London, UK (2026)**\
+**PhD in Economics \| Brunel University London, UK (2026)**\
 [Michael.Willox@brunel.ac.uk](mailto:Michael.Willox@brunel.ac.uk)
 
 [LinkedIn](https://www.linkedin.com/in/michael-willox) \| [GitHub](https://github.com/MichaelWillox) \| [Google Scholar](https://scholar.google.com/citations?user=ufTAM-AAAAAJ&hl=en) \| [ORCID](https://orcid.org/0000-0003-2738-5994) \| [RePEc](https://authors.repec.org/pro/pwi388/)
@@ -91,7 +91,7 @@ format-links: false
 
 ## Education
 
--   **PhD in Economics and Finance**, Brunel University London, London, UK (Oct 2023 – Oct 2026); thesis successfully defended October 7, 2026, graduation expected July 2027
+-   **PhD in Economics and Finance**, Brunel University of London, London, UK (Oct 2023 – Oct 2026); thesis successfully defended October 7, 2026, graduation expected July 2027
 
 -   **Canadian Securities Course**, Canadian Securities Institute, Ottawa, Canada (Oct 2004)
 
@@ -113,11 +113,11 @@ format-links: false
 
 ## Professional Service
 
--   Peer reviewer, *Empirical Economics*
+-   Peer reviewer, *Empirical Economics*, *International Productivity Monitor*
 
 ## Awards
 
--   Statistics Canada Award of Excellence: Outstanding Contribution Award, 2020. Presented for analysis and modeling the demand and supply of personal protective equipment (PPE) across Canada by sector and region during the COVID-19 Pandemic.
+-   Statistics Canada Award of Excellence: Outstanding Contribution Award, 2020. Presented for analysis and modelling the demand and supply of personal protective equipment (PPE) across Canada by sector and region during the COVID-19 Pandemic.
 
 -   Statistics Canada Award of Excellence: Excellence in Project Delivery, 2017. Presented for developing the first ever online small business productivity benchmarking tool for the Business Development Bank of Canada (BDC) allowing small businesses to measure their productivity relative to their peers in the same industry.
      
